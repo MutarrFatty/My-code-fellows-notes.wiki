@@ -34,7 +34,7 @@ Ans: relative path- with relative path you enter cd to change to current directo
 Ans: Absolute path- With absolute path, you put the slash "/" in front of the path to lead to the root directory.
 
 
-Ans: tilde(~)-Using the tilde character (”~”) at the start of your path similarly means “starting from my home directory”.
+Ans: tilde (~)-Using the tilde character (”~”) at the start of your path similarly means “starting from my home directory”.
 
 
 
